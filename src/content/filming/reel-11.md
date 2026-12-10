@@ -1,0 +1,21 @@
+---
+category: reelsFilming
+format: reel
+orientation: portrait
+title:
+  en: "Gigafa"
+  pt: "Gigafa"
+description:
+  en: ""
+  pt: ""
+role:
+  en: "Director, Editor"
+  pt: "Realização, Edição"
+videoUrl: "/images/filming/reels/r11.mp4"
+thumbnail: "/images/filming/reels/r11.png"
+year: 2026
+order: 4
+enabled: true
+---
+
+Replace this placeholder with a short write-up of the project.
